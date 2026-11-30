@@ -1,0 +1,112 @@
+
+---
+layout: default
+title: Blog
+description: Descubre destinos, culturas y experiencias auténticas en Florianópolis y otros lugares de Brasil.
+lang: es
+permalink: /es/
+---
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            🌿 Bienvenido al Blog de SustainaTrip
+        </span>
+
+        <h1>
+            Descubre destinos que inspiran,
+            preservan y conectan personas.
+        </h1>
+
+        <p>
+            Historias, cultura, ecoturismo, gastronomía y experiencias
+            para explorar Florianópolis y otros destinos de una manera
+            consciente y auténtica.
+        </p>
+
+        <a href="#articulos" class="btn-primary">
+            Explorar artículos
+        </a>
+
+    </div>
+
+</section>
+
+<section id="articulos" class="latest-posts">
+
+    <div class="section-header">
+
+        <h2>Últimos artículos</h2>
+
+        <p>
+            Contenidos sobre turismo responsable, cultura,
+            naturaleza y experiencias auténticas.
+        </p>
+
+    </div>
+
+    <div class="posts-grid">
+
+
+
+        {% assign spanish_posts = site.es_posts | sort: "date" | reverse %}
+
+        {% for post in spanish_posts %}
+
+        <article class="card">
+
+            {% if post.image %}
+            <a href="{{ post.url | relative_url }}">
+                <img
+                    src="{{ post.image | relative_url }}"
+                    alt="{{ post.title | escape }}"
+                    loading="lazy">
+            </a>
+            {% endif %}
+
+            <div class="card-content">
+
+                {% if post.categories and post.categories.size > 0 %}
+                <span class="badge">
+                    {{ post.categories.first }}
+                </span>
+                {% endif %}
+
+                <h3>
+                    <a href="{{ post.url | relative_url }}">
+                        {{ post.title }}
+                    </a>
+                </h3>
+
+                <small>
+                    {{ post.date | date: "%d/%m/%Y" }}
+                </small>
+
+                <p>
+                    {{ post.excerpt | strip_html | truncate: 170 }}
+                </p>
+
+                <a
+                    href="{{ post.url | relative_url }}"
+                    class="read-more">
+                    Seguir leyendo →
+                </a>
+
+            </div>
+
+        </article>
+
+        {% else %}
+
+        <p>
+            Estamos preparando nuevos artículos en español.
+            ¡Muy pronto encontrarás novedades aquí!
+        </p>
+
+        {% endfor %}
+
+    </div>
+
+</section>
