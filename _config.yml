@@ -20,6 +20,12 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-polyglot
+
+languages: ["pt-BR", "en", "es"]
+default_lang: "pt-BR"
+exclude_from_localization: ["images", "assets", "CNAME"]
+parallel_localization: false
 
 defaults:
   - scope:
