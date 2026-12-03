@@ -10,8 +10,6 @@ categories:
 
 Destinos
 
-tags:
-
 Florianópolis
 
 Santa Catarina
