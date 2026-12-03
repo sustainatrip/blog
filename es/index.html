@@ -1,106 +1,82 @@
+
 ---
 layout: default
-title: Blog
+title: "SustainaTrip Blog | Turismo Sostenible en Florianópolis"
+lang: es
+permalink: /es/
 ---
 
 <section class="hero">
-
-    <div class="hero-content">
-
-        <span class="hero-tag">
-            🌿 Bem-vindo ao Blog da SustainaTrip
-        </span>
-
-        <h1>
-            Descubra destinos que inspiram,
-            preservam e conectam pessoas.
-        </h1>
-
-        <p>
-            Histórias, cultura, ecoturismo, gastronomia e experiências
-            para explorar Florianópolis e outros destinos de forma
-            consciente e sustentável.
-        </p>
-
-        <a href="#artigos" class="btn-primary">
-            Explorar artigos
-        </a>
-
-    </div>
-
+  <div class="container">
+    <h1>Experiencias de Turismo Sostenible en Florianópolis</h1>
+    <p class="muted">
+      Descubre la naturaleza, la cultura y las experiencias auténticas del sur de Brasil.
+    </p>
+  </div>
 </section>
 
-<section id="artigos" class="latest-posts">
 
-    <div class="section-header">
+<section class="posts">
+  <div class="container">
 
-        <h2>Últimos artigos</h2>
+    <h2>Últimas Historias</h2>
 
-        <p>
-            Conteúdos sobre turismo sustentável, cultura,
-            natureza e experiências autênticas.
-        </p>
+    <div class="post-grid">
 
-    </div>
+      {% for post in site.posts %}
 
-    <div class="posts-grid">
+        {% if post.path contains "es/_posts" %}
 
-        {% for post in site.posts %}
-        {% unless post.path contains "en/_posts" %}
+        <article class="post-card">
 
-        <article class="card">
+          {% if post.image %}
+          <img 
+            src="{{ post.image | relative_url }}" 
+            alt="{{ post.title }}"
+          >
+          {% endif %}
 
-            {% if post.image %}
-            <a href="{{ post.url | relative_url }}">
-                <img
-                    src="{{ post.image | relative_url }}"
-                    alt="{{ post.title }}">
-            </a>
+          <div class="post-content">
+
+            <h3>
+              <a href="{{ post.url | relative_url }}">
+                {{ post.title }}
+              </a>
+            </h3>
+
+            {% if post.excerpt %}
+            <p>
+              {{ post.excerpt | strip_html | truncate: 160 }}
+            </p>
             {% endif %}
 
-            <div class="card-content">
+            <div class="post-meta">
+              <span>
+                {{ post.date | date: "%d de %B de %Y" }}
+              </span>
 
-                {% if post.categories and post.categories.size > 0 %}
-                <span class="badge">
-                    {{ post.categories.first }}
-                </span>
-                {% endif %}
-
-                <h3>
-
-                    <a href="{{ post.url | relative_url }}">
-                        {{ post.title }}
-                    </a>
-
-                </h3>
-
-                <small>
-                    {{ post.date | date: "%d de %B de %Y" }}
-                </small>
-
-                <p>
-
-                    {{ post.excerpt
-                        | strip_html
-                        | truncate: 170 }}
-
-                </p>
-
-                <a
-                    href="{{ post.url | relative_url }}"
-                    class="read-more">
-
-                    Continuar lendo →
-
-                </a>
-
+              {% assign words = post.content | number_of_words %}
+              <span>
+                {{ words | divided_by: 200 | plus: 1 }} min de lectura
+              </span>
             </div>
+
+            <a 
+              class="read-more" 
+              href="{{ post.url | relative_url }}"
+            >
+              Leer más →
+            </a>
+
+          </div>
 
         </article>
 
-        {% endunless %}
-        {% endfor %}
+        {% endif %}
+
+      {% endfor %}
 
     </div>
 
+  </div>
 </section>
