@@ -1,16 +1,15 @@
-
 ---
 layout: default
-title: "SustainaTrip Blog | Turismo Sostenible en Florianópolis"
-lang: es
-permalink: /es/
+title: "SustainaTrip Blog | Sustainable Travel in Florianópolis"
+lang: en
+permalink: /en/
 ---
 
 <section class="hero">
   <div class="container">
-    <h1>Experiencias de Turismo Sostenible en Florianópolis</h1>
+    <h1>Sustainable Travel Experiences in Florianópolis</h1>
     <p class="muted">
-      Descubre la naturaleza, la cultura y las experiencias auténticas del sur de Brasil.
+      Discover nature, culture and authentic experiences in Southern Brazil.
     </p>
   </div>
 </section>
@@ -19,13 +18,13 @@ permalink: /es/
 <section class="posts">
   <div class="container">
 
-    <h2>Últimas Historias</h2>
+    <h2>Latest Stories</h2>
 
     <div class="post-grid">
 
       {% for post in site.posts %}
 
-        {% if post.path contains "es/_posts" %}
+        {% if post.path contains "en/_posts" %}
 
         <article class="post-card">
 
@@ -52,12 +51,12 @@ permalink: /es/
 
             <div class="post-meta">
               <span>
-                {{ post.date | date: "%d de %B de %Y" }}
+                {{ post.date | date: "%B %d, %Y" }}
               </span>
 
               {% assign words = post.content | number_of_words %}
               <span>
-                {{ words | divided_by: 200 | plus: 1 }} min de lectura
+                {{ words | divided_by: 200 | plus: 1 }} min read
               </span>
             </div>
 
@@ -65,7 +64,7 @@ permalink: /es/
               class="read-more" 
               href="{{ post.url | relative_url }}"
             >
-              Leer más →
+              Read more →
             </a>
 
           </div>
