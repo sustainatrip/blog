@@ -1,4 +1,3 @@
-florianopolis-forte-santana-ponte-hercilio-luz-beira-mar.md
 ---
 layout: post title: "Explorando Florianópolis: história, arquitetura e paisagens entre o Estreito e o Centro" 
 date: 2026-12-05 
