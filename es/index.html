@@ -1,10 +1,6 @@
-
 ---
 layout: default
 title: Blog
-description: Descubre destinos, culturas y experiencias auténticas en Florianópolis y otros lugares de Brasil.
-lang: es
-permalink: /es/
 ---
 
 <section class="hero">
@@ -12,48 +8,45 @@ permalink: /es/
     <div class="hero-content">
 
         <span class="hero-tag">
-            🌿 Bienvenido al Blog de SustainaTrip
+            🌿 Bem-vindo ao Blog da SustainaTrip
         </span>
 
         <h1>
-            Descubre destinos que inspiran,
-            preservan y conectan personas.
+            Descubra destinos que inspiram,
+            preservam e conectam pessoas.
         </h1>
 
         <p>
-            Historias, cultura, ecoturismo, gastronomía y experiencias
-            para explorar Florianópolis y otros destinos de una manera
-            consciente y auténtica.
+            Histórias, cultura, ecoturismo, gastronomia e experiências
+            para explorar Florianópolis e outros destinos de forma
+            consciente e sustentável.
         </p>
 
-        <a href="#articulos" class="btn-primary">
-            Explorar artículos
+        <a href="#artigos" class="btn-primary">
+            Explorar artigos
         </a>
 
     </div>
 
 </section>
 
-<section id="articulos" class="latest-posts">
+<section id="artigos" class="latest-posts">
 
     <div class="section-header">
 
-        <h2>Últimos artículos</h2>
+        <h2>Últimos artigos</h2>
 
         <p>
-            Contenidos sobre turismo responsable, cultura,
-            naturaleza y experiencias auténticas.
+            Conteúdos sobre turismo sustentável, cultura,
+            natureza e experiências autênticas.
         </p>
 
     </div>
 
     <div class="posts-grid">
 
-
-
-        {% assign spanish_posts = site.es_posts | sort: "date" | reverse %}
-
-        {% for post in spanish_posts %}
+        {% for post in site.posts %}
+        {% unless post.path contains "en/_posts" %}
 
         <article class="card">
 
@@ -61,8 +54,7 @@ permalink: /es/
             <a href="{{ post.url | relative_url }}">
                 <img
                     src="{{ post.image | relative_url }}"
-                    alt="{{ post.title | escape }}"
-                    loading="lazy">
+                    alt="{{ post.title }}">
             </a>
             {% endif %}
 
@@ -75,36 +67,38 @@ permalink: /es/
                 {% endif %}
 
                 <h3>
+
                     <a href="{{ post.url | relative_url }}">
                         {{ post.title }}
                     </a>
+
                 </h3>
 
                 <small>
-                    {{ post.date | date: "%d/%m/%Y" }}
+                    {{ post.date | date: "%d de %B de %Y" }}
                 </small>
 
                 <p>
-                    {{ post.excerpt | strip_html | truncate: 170 }}
+
+                    {{ post.excerpt
+                        | strip_html
+                        | truncate: 170 }}
+
                 </p>
 
                 <a
                     href="{{ post.url | relative_url }}"
                     class="read-more">
-                    Seguir leyendo →
+
+                    Continuar lendo →
+
                 </a>
 
             </div>
 
         </article>
 
-        {% else %}
-
-        <p>
-            Estamos preparando nuevos artículos en español.
-            ¡Muy pronto encontrarás novedades aquí!
-        </p>
-
+        {% endunless %}
         {% endfor %}
 
     </div>
