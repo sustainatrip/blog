@@ -1,5 +1,6 @@
 ---
-layout: post title: "Explorando Florianópolis: história, arquitetura e paisagens entre o Estreito e o Centro" 
+layout: post 
+title: "Explorando Florianópolis: história, arquitetura e paisagens entre o Estreito e o Centro" 
 date: 2026-12-05 
 author: Kenner Enrique
 
@@ -7,21 +8,7 @@ description: "Conheça o Forte Santana, a Ponte Hercílio Luz e a orla central d
 
 categories:
 
-Destinos
-
-tags:
-
-Florianópolis
-
-Santa Catarina
-
-Turismo Cultural
-
-Patrimônio Histórico
-
-Turismo Urbano
-
-Roteiros em Florianópolis
+-Destinos
 
 image: https://raw.githubusercontent.com/sustainatrip/blog/refs/heads/main/images/florianopolis-forte-santana-ponte-hercilio-luz.png
 ---
