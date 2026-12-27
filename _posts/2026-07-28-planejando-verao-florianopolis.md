@@ -13,6 +13,7 @@ categories:
 
 image: https://raw.githubusercontent.com/sustainatrip/blog/refs/heads/main/images/turista-esperto-planeja-florianopolis.png
 
+---
 Planejando o verão em Florianópolis: guia prático para sua viagem
 
 O verão é um dos períodos mais movimentados de Florianópolis. Entre praias, trilhas, passeios de barco e restaurantes, a cidade recebe visitantes de diferentes regiões do Brasil e do exterior.
