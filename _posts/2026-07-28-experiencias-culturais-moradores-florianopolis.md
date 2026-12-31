@@ -1,9 +1,8 @@
 ---
-
 layout: post
 title: "Cultura de Florianópolis: tradições e experiências com moradores locais"
 date: 2026-12-26
-author: SustainaTrip
+author: Kene
 
 description: "Conheça a cultura de Florianópolis por meio da pesca artesanal, renda de bilro, engenhos de farinha, gastronomia e tradições das comunidades locais."
 
@@ -12,7 +11,7 @@ categories:
 - Experiências
 
 image: https://raw.githubusercontent.com/sustainatrip/blog/refs/heads/main/images/experiencias-culturais-com-moradores.png
-
+---
 Cultura de Florianópolis: tradições e experiências com moradores locais
 
 Conhecer Florianópolis vai muito além de visitar praias e mirantes. A história da cidade também está presente nas comunidades tradicionais, nos costumes, na gastronomia e nos saberes transmitidos entre gerações.

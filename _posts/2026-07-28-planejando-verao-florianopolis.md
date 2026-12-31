@@ -1,5 +1,4 @@
 ---
-
 layout: post
 title: "Planejando o verão em Florianópolis: guia prático para sua viagem"
 date: 2026-07-28
@@ -12,7 +11,6 @@ categories:
 - Planejamento
 
 image: https://raw.githubusercontent.com/sustainatrip/blog/refs/heads/main/images/turista-esperto-planeja-florianopolis.png
-
 ---
 Planejando o verão em Florianópolis: guia prático para sua viagem
 
