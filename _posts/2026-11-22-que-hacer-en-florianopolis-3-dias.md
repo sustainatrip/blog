@@ -1,23 +1,24 @@
----
 
+---
 layout: post
-title: "O que fazer em Florianópolis em 3 dias: roteiro por região"
-description: "Planeje sua viagem a Florianópolis com um roteiro de 3 dias pelas praias, trilhas, gastronomia e cultura da Ilha da Magia."
+title: "Qué hacer en Florianópolis en 3 días: itinerario por regiones"
+description: "¿Tienes 3 días para conocer Florianópolis? Descubre un itinerario por regiones con playas, senderos, gastronomía local y cultura para aprovechar al máximo tu viaje."
 date: 2026-11-22
 last_modified_at: 2026-11-22
 categories:
+  - Florianópolis
+  - Itinerarios
 
-- Florianópolis
-- Roteiros
-  tags:
-- Florianópolis
-- roteiro de viagem
-- praias de Florianópolis
-- turismo em Santa Catarina
-- viagem de 3 dias
-  permalink: /blog/roteiro-florianopolis-3-dias/
+tags:
+  - Florianópolis
+  - itinerario de viaje
+  - playas de Florianópolis
+  - turismo en Santa Catarina
+  - viaje de 3 días
 
+image: https://raw.githubusercontent.com/sustainatrip/blog/refs/heads/main/images/7-destinos-ecoturismo.png
 ---
+
 
 Três dias em Florianópolis são suficientes para conhecer diferentes paisagens da ilha, experimentar um pouco da gastronomia local e descobrir por que a cidade atrai viajantes durante o ano inteiro.
 
