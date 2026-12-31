@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "Qué hacer en Florianópolis en 3 días: itinerario por regiones"
