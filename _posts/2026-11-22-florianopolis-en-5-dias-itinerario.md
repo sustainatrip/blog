@@ -1,26 +1,19 @@
 ---
-
 layout: post
-title: "Florianópolis em 5 dias: roteiro completo para conhecer a Ilha"
-description: "Vai passar 5 dias em Florianópolis? Confira um roteiro por regiões com praias, natureza, cultura açoriana, Ilha do Campeche e dicas para aproveitar melhor a viagem."
+title: "Florianópolis en 5 días: itinerario completo para descubrir la isla"
+description: "¿Vas a visitar Florianópolis durante 5 días? Descubre un itinerario por regiones con playas, naturaleza, cultura local, Isla de Campeche y consejos para aprovechar tu viaje."
 date: 2026-11-22
 last_modified_at: 2026-11-22
 author: SustainaTrip
 
 categories:
-
-- Florianópolis
-- Roteiros
-- Florianópolis
-- roteiro de viagem
-- o que fazer em Florianópolis
-- Ilha do Campeche
-- praias de Florianópolis
-- turismo em Santa Catarina
-  permalink: /blog/roteiro-florianopolis-5-dias/
+  - Florianópolis
+  - Itinerarios
+  - Turismo en Florianópolis
 
 image: https://raw.githubusercontent.com/sustainatrip/blog/refs/heads/main/images/7-destinos-ecoturismo.png
 ---
+
 
 Florianópolis em 5 dias: roteiro completo para conhecer a Ilha
 
